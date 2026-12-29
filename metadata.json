@@ -1,0 +1,6 @@
+{
+  "name": "คลื่นไทย",
+  "description": "วิทยุออนไลน์ไทยกว่า 104 สถานี รองรับ MP3, AAC และ HLS เล่นเบื้องหลังได้พร้อมตัวจับเวลาปิดและรายการโปรด",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
